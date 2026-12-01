@@ -10,7 +10,7 @@
  */
 class Solution {
     public ListNode doubleIt(ListNode head) {
-        Stack<Integer>st=new Stack<>();
+        Deque<Integer>st=new ArrayDeque<>();
         int carry=0;
         ListNode curr=head;
         while(curr!=null){
